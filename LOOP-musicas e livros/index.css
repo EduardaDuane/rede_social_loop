@@ -573,3 +573,26 @@ h1.itens:hover {
     color: #C6F45B;
     font-size: 12px;
 }
+
+/* CENTRALIZAR CONTEÚDO PRINCIPAL */
+
+.boasvindas {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 0;
+}
+
+.boasvindas2 {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+    color: #bbbbbb;
+}
+
+/* CENTRALIZAR O FEED */
+
+.feed {
+    max-width: 600px;
+    width: 100%;
+    margin: 30px auto 0;
+}
